@@ -3,6 +3,16 @@ import createMDX from "@next/mdx";
 
 const nextConfig: NextConfig = {
   pageExtensions: ["ts", "tsx", "md", "mdx"],
+  images: {
+    // Images uploaded in the glasspad editor.
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "*.public.blob.vercel-storage.com",
+        pathname: "/glasspads/images/**",
+      },
+    ],
+  },
   async headers() {
     return [
       {

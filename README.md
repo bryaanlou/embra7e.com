@@ -39,6 +39,20 @@ Before committing images, compress them and strip EXIF (phone photos contain GPS
 exiftool -all= -overwrite_original <file>
 ```
 
+## Glasspad chart
+
+`/glasspads` shows the latest published version of the chart. Edit it at `/glasspads/edit`, which requires signing in with the GitHub account set in `lib/editor-auth.ts`.
+
+Each publish writes a new JSON file to Vercel Blob, so older versions can be loaded again from the editor. `content/glasspads.json` is the original chart, used when no Blob store is connected or storage is down during a build.
+
+Production setup:
+
+- A public Blob store connected to the project
+- A GitHub OAuth app with the callback URL `https://www.embra7e.com/api/editor/callback`
+- `EDITOR_GITHUB_CLIENT_ID` and `EDITOR_GITHUB_CLIENT_SECRET` in the Vercel environment variables
+
+Without those, `npm run dev` allows editing from `localhost` only and saves to `.glasspads/`, which is not committed and does not affect the live site.
+
 ## Where things live
 
 | What | File |

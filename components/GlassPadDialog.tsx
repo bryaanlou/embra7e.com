@@ -71,9 +71,9 @@ export function GlassPadDialog({ pad, review, onClose }: Props) {
               {review && (
                 <Link
                   href={`/articles/${review.slug}`}
-                  className="rounded-full bg-accent px-4 py-2 font-medium text-bg hover:bg-fg transition-colors"
+                  className="text-accent hover:text-fg transition-colors"
                 >
-                  Read the review
+                  My thoughts
                 </Link>
               )}
               {pad.link && (
