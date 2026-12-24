@@ -64,9 +64,12 @@ export default function RootLayout({
               <Logo size={22} className="text-accent" />
               <span>embrace</span>
             </Link>
-            <div className="flex items-center gap-6 text-sm text-muted">
+            <div className="flex items-center gap-4 sm:gap-6 text-sm text-muted">
               <Link href="/articles" className="hover:text-fg transition-colors">
                 Articles
+              </Link>
+              <Link href="/glasspads" className="hover:text-fg transition-colors whitespace-nowrap">
+                Glasspads
               </Link>
               <Link href="/about" className="hover:text-fg transition-colors">
                 About
