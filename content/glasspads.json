@@ -3,8 +3,8 @@
     "id": "kyomi-ryo",
     "name": "Ryo",
     "brand": "Kyomi",
-    "speed": 84,
-    "texture": 91,
+    "speed": 86,
+    "texture": 90,
     "image": "/media/glasspads/kyomi-ryo.webp",
     "note": "Very fast, dry and heavily textured, with a smooth push-in slowdown.",
     "review": "kyomi-ryo"
@@ -13,8 +13,8 @@
     "id": "abyssgaming-veil",
     "name": "Lanyu / Veil",
     "brand": "Abyssgaming",
-    "speed": 82,
-    "texture": 64,
+    "speed": 89,
+    "texture": 69,
     "image": "/media/glasspads/abyssgaming-veil.webp",
     "note": "Fast and textured, and leans heavily into its push-in slowdown."
   },
@@ -22,8 +22,8 @@
     "id": "padsmith-rosa",
     "name": "Rosa",
     "brand": "Padsmith",
-    "speed": 21,
-    "texture": 36,
+    "speed": 22,
+    "texture": 51,
     "image": "/media/glasspads/padsmith-rosa.webp",
     "note": "Keeps a lot of the pros of cloth without compromising on the glass glide."
   },
@@ -40,56 +40,56 @@
     "id": "special-gear-autumn-whispers",
     "name": "Autumn Whispers",
     "brand": "Special Gear",
-    "speed": 91,
-    "texture": 0,
+    "speed": 86,
+    "texture": 6,
     "image": "/media/glasspads/autumn-whispers.webp"
   },
   {
     "id": "dysphoria-mio",
     "name": "Mio",
     "brand": "Dysphoria",
-    "speed": 77,
-    "texture": 36,
+    "speed": 80,
+    "texture": 35,
     "image": "/media/glasspads/dysphoria-mio.webp"
   },
   {
     "id": "elisa",
     "name": "Elisa",
     "brand": "Hachiware",
-    "speed": 51,
-    "texture": -93,
+    "speed": 54,
+    "texture": -91,
     "image": "/media/glasspads/elisa.webp"
   },
   {
     "id": "hachiware-ice",
     "name": "Ice",
     "brand": "Hachiware",
-    "speed": 53,
-    "texture": 65,
+    "speed": 59,
+    "texture": 62,
     "image": "/media/glasspads/hachiware-ice.webp"
   },
   {
     "id": "jingliu",
     "name": "Jingliu",
     "brand": "Dysphoria x Uncle Panda",
-    "speed": 72,
-    "texture": -76,
+    "speed": 64,
+    "texture": -68,
     "image": "/media/glasspads/jingliu.webp"
   },
   {
     "id": "lingfeng",
     "name": "Lingfeng",
     "brand": "Kirisame",
-    "speed": 48,
-    "texture": 88,
+    "speed": 53,
+    "texture": 95,
     "image": "/media/glasspads/lingfeng.webp"
   },
   {
     "id": "mizuki",
     "name": "Mizuki",
     "brand": "Statice",
-    "speed": 54,
-    "texture": 45,
+    "speed": 67,
+    "texture": 48,
     "image": "/media/glasspads/mizuki.webp"
   },
   {
@@ -120,8 +120,8 @@
     "id": "yanpo",
     "name": "Yanpo",
     "brand": "Abyssgaming",
-    "speed": 92,
-    "texture": -60,
+    "speed": 89,
+    "texture": -52,
     "image": "/media/glasspads/yanpo.webp"
   },
   {
