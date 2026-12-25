@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { EditorSignIn } from "@/components/EditorSignIn";
 import { GlassPadWorkspaceLoader } from "@/components/GlassPadWorkspaceLoader";
 import { getAllArticles } from "@/lib/articles";
 import { getGitHubApp, isEditor } from "@/lib/editor-auth";
@@ -33,21 +34,12 @@ export default async function EditGlassPadsPage({
 }) {
   if (!(await isEditor())) {
     const { error } = await searchParams;
-    const message = getGitHubApp() ? ERRORS[error ?? ""] : ERRORS.setup;
+    const canSignIn = Boolean(getGitHubApp());
     return (
-      <div className="max-w-2xl mx-auto space-y-4">
-        <h1 className="text-2xl font-semibold tracking-tight">Edit chart</h1>
-        {message && <p className="text-muted">{message}</p>}
-        {getGitHubApp() && (
-          // A plain link: this route redirects to another site.
-          <a
-            href="/api/editor/login"
-            className="inline-block rounded-full bg-accent px-4 py-2 text-sm font-medium text-bg hover:bg-fg transition-colors"
-          >
-            Sign in with GitHub
-          </a>
-        )}
-      </div>
+      <EditorSignIn
+        canSignIn={canSignIn}
+        message={canSignIn ? ERRORS[error ?? ""] : ERRORS.setup}
+      />
     );
   }
 
