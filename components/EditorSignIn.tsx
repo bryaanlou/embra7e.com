@@ -40,7 +40,7 @@ export function EditorSignIn({
         <div className="space-y-6 p-8 text-center">
           <div className="space-y-2">
             <h1 className="text-2xl font-semibold tracking-tight">Glasspad Chart editor</h1>
-            <p className="text-sm text-muted">Limited to my GitHub account.</p>
+            <p className="text-sm text-muted">Private.</p>
           </div>
           {message && (
             <p
