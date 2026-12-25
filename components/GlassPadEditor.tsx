@@ -45,8 +45,8 @@ export function GlassPadEditor({ pad, reviews, onChange, onDelete }: Props) {
   if (!pad) {
     return (
       <p className="rounded-2xl border border-border p-5 text-sm text-muted">
-        Drag a pad to move it, or select one to edit its details. Changes save
-        to content/glasspads.json.
+        Drag a pad to move it, or select one to edit its details. Nothing
+        goes live until you publish.
       </p>
     );
   }
@@ -63,7 +63,11 @@ export function GlassPadEditor({ pad, reviews, onChange, onDelete }: Props) {
         method: "POST",
         body: form,
       });
-      if (!res.ok) throw new Error(`Upload failed (${res.status})`);
+      if (!res.ok) {
+        const body = await res.json().catch(() => null);
+        setUploadStatus(body?.error ?? `Upload failed (${res.status})`);
+        return;
+      }
       const { image } = await res.json();
       onChange(id, { image });
       setUploadStatus("");
@@ -141,7 +145,7 @@ export function GlassPadEditor({ pad, reviews, onChange, onDelete }: Props) {
           onChange={(e) => onChange(id, { note: e.target.value })}
         />
       </Field>
-      <Field label="Review">
+      <Field label="Article">
         <select
           className={fieldClass}
           value={pad.review ?? ""}
