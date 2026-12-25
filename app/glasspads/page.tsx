@@ -5,7 +5,7 @@ import { getPublishedPads } from "@/lib/glasspads-store";
 
 export const metadata = {
   title: "Glasspad Chart — embrace",
-  description: "How glasspads feel to me, by speed and texture.",
+  description: "Glasspads plotted by speed and texture.",
 };
 
 // Publishing refreshes the page right away; this is only a safety net.
@@ -20,7 +20,7 @@ export default async function GlassPadsPage() {
       <div className="space-y-2">
         <h1 className="text-2xl font-semibold tracking-tight">Glasspad Chart</h1>
         <p className="text-muted">
-          How glasspads feel to me, by speed and texture.
+          Plotted by speed and texture.
         </p>
       </div>
       <GlassPadChart pads={pads} reviews={reviews} />
